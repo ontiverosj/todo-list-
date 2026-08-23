@@ -5,13 +5,55 @@
 **Scripture anchor:** Galatians 5:25
 **Read the chapter:** [For the Strength of Youth, chapter 5](https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/05-walk-in-gods-light?lang=eng)
 
-Every chapter of the guide is built from three things: **eternal truths**, **invitations**,
-and **promised blessings**. Teach them in that order. The truth is *why*, the invitation is
-*what to do*, and the blessing is *what God promises in return*.
+---
 
-> **You have about 20 minutes.** The quorum or class block is 25 minutes and includes
-> quorum or class business. Every run sheet below is built for roughly 22 minutes of teaching.
-> That is not enough time to cover a whole chapter — so don't try to.
+## Start with the objective, not the content
+
+> What do you want members to feel, do, or become?
+
+**At the end of this lesson, the attendees will be able to:**
+
+> Feel that the Spirit is worth protecting—and change one daily input this week that is crowding Him out.
+
+Compare the two forms before you write your own:
+
+| | |
+|---|---|
+| **Weak** | "Learn about faith in Alma 32." |
+| **Strong** | "Feel hope that faith can grow from simple efforts—plant one seed this week." |
+
+A weak objective names material to cover. A strong one names something to feel and one thing to
+do this week. If your objective is a topic, rewrite it before you plan anything else.
+
+---
+
+## The pattern for 25 minutes
+
+| Time | Segment |
+|------|---------|
+| 2-3 min | Welcome & focus on one doctrine |
+| 15-18 min | Scripture-centered discussion (2-4 strong questions) |
+| 3-5 min | Testimony, application, one invitation |
+
+Every run sheet below is this pattern. Note the middle: **2–4 strong questions**, not ten
+adequate ones. Fifteen minutes divided by four questions is under four minutes each — and a
+question worth asking takes longer than that to answer well.
+
+---
+
+## SEAL — one repeatable engine for discussion
+
+- **S — Scene:** What is happening?
+- **E — Empathize:** How would you feel if you were there?
+- **A — About the Savior:** What did you learn about Him?
+- **L — Live it:** What will you do as a result?
+
+> **Don't skip "E"—it turns analysis into feeling.**
+
+SEAL works on any scripture passage, which is what makes it worth memorizing: you never again
+have to invent a discussion structure on Saturday night. Scene grounds them, Empathize moves it
+from the page to the heart, About the Savior makes it doctrine rather than a story, and Live it
+turns it into a choice.
 
 ---
 
@@ -49,50 +91,48 @@ Introduces the month. Everything else this month refers back to it.
 
 | Time | Segment |
 |------|---------|
-| 0–2 min | Open with the scripture |
-| 2–12 min | One or two eternal truths |
-| 12–18 min | Extend the invitations |
-| 18–22 min | Promised blessings and testimony |
+| 2-3 min | Welcome & focus on one doctrine |
+| 15-18 min | Scripture-centered discussion (2-4 strong questions) |
+| 3-5 min | Testimony, application, one invitation |
 
-### 0–2 min · Open with the scripture
+### 2–3 min · Welcome & focus on one doctrine
 
-Read **Galatians 5:25** together. One question: what does this have to do with
-"Walk in God's light"? Take two or three answers and move on — this is a door, not the room.
-
-### 2–12 min · One or two eternal truths
-
-Pick the one or two that matter most for *your* class this month:
+Pick **one** eternal truth and name it out loud as the doctrine for today:
 
 - You can have the Holy Ghost as a constant companion.
 - Making good choices improves your ability to feel the Spirit.
 
-**One truth taught well beats all of them mentioned in passing.** In ten minutes you get one
-real discussion, maybe two. Choose before Sunday; don't decide in the room.
+**One truth taught well beats all of them mentioned in passing.** Choose before Sunday; don't
+decide in the room. Everything for the next fifteen minutes serves the one you picked.
 
-For whichever you choose, ask rather than tell:
+### 15–18 min · Scripture-centered discussion
 
-- Where have you seen this be true?
-- What would change this week if you fully believed it?
+Read **Galatians 5:25** and run SEAL on it:
 
-### 12–18 min · Extend the invitations
+- **S — Scene:** What is happening in Galatians 5:25?
+- **E — Empathize:** How would you feel if you were there?
+- **A — About the Savior:** What does this teach about Jesus Christ?
+- **L — Live it:** What will you do this week as a result?
 
-Read them in the guide's own words:
+That is four questions — the whole budget. Resist adding a fifth. If the class is carrying one
+of them somewhere real, stay there and drop the rest.
+
+### 3–5 min · Testimony, application, one invitation
+
+Read the promised blessings:
+
+- You can have the Spirit with you always.
+
+Then the invitations, in the guide's own words:
 
 1. Make time for the Lord every day.
 2. Seek that which uplifts, inspires, and invites the Spirit.
 3. Use social media to uplift.
 4. Seek wholesome experiences and real, lasting relationships.
 
-Then each young person picks **one** to work on this month. One — not all of them.
-Write them down and keep the list; you come back to it on the last Sunday.
-
-### 18–22 min · Promised blessings and testimony
-
-Read what God actually promises:
-
-- You can have the Spirit with you always.
-
-Bear testimony of the Savior — a minute, not five — and end on time.
+Each young person picks **one** to work on this month — not all of them. Write them down and
+keep the list; you come back to it on the last Sunday. Bear testimony of the Savior briefly and
+end on time.
 
 ---
 
@@ -101,68 +141,80 @@ Bear testimony of the Savior — a minute, not five — and end on time.
 Use the January 2027 issue of the *For the Strength of Youth* magazine, which carries this
 chapter's supplemental material. See the [magazine in Gospel Library](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng).
 
-These weeks are for **application**, not new doctrine. Pick *one* main activity — the budget
-below only fits one.
+These weeks are for **application**, not new doctrine.
 
 | Time | Segment |
 |------|---------|
-| 0–3 min | Follow up on the invitations |
-| 3–18 min | One activity (pick a single option below) |
-| 18–22 min | Recommit and testify |
+| 2-3 min | Welcome & focus on one doctrine |
+| 15-18 min | Scripture-centered discussion (2-4 strong questions) |
+| 3-5 min | Testimony, application, one invitation |
 
-### 0–3 min · Follow up
+### 2–3 min · Welcome & focus
 
-"How is the invitation you picked going?" Expect some to say badly. That is the useful answer —
-don't rush past it.
+Restate the same doctrine from fast Sunday, then: "How is the invitation you picked going?"
+Expect some to say badly. That is the useful answer — don't rush past it.
 
-### 3–18 min · Pick one
+### 15–18 min · Scripture-centered discussion — pick one
+
+The budget fits **one** of these, not two:
 
 - Have a young person teach one of this month's invitations from their own experience.
-- Take one "What about ...?" question — *How can I know if I'm feeling the Holy Ghost?* / *What is pornography? Why should I avoid it?* — and work through the guide's answer together.
+- Take one "What about ...?" question — *How can I know if I'm feeling the Holy Ghost?* / *What is pornography? Why should I avoid it?* — and run it through SEAL against a scripture that answers it.
 - Do the invitation instead of discussing it: service, family history, temple prep, writing a testimony.
 - Take one article from this month's magazine and discuss what it asks of you.
 
-### 18–22 min · Recommit and testify
+Whatever you pick, keep it scripture-centered and hold to 2–4 strong questions.
 
-Back to the invitation each person chose. What is the next specific step this week? Close briefly.
+### 3–5 min · Testimony, application, one invitation
+
+Back to the invitation each person chose. What is the next specific step this week? Testify and close.
 
 ---
 
 ## Last Sunday — scripture heroes
 
 People in the scriptures who lived this principle. Young women study women; young men study men.
-The question underneath it, as Elder Homer framed it: *Who am I? Who am I becoming?*
+The question underneath it: *Who am I? Who am I becoming?*
 
 | Time | Segment |
 |------|---------|
-| 0–3 min | Read the passage |
-| 3–13 min | Discuss the hero |
-| 13–19 min | Close the loop on the month |
-| 19–22 min | Who am I becoming? |
+| 2-3 min | Welcome & focus on one doctrine |
+| 15-18 min | Scripture-centered discussion (2-4 strong questions) |
+| 3-5 min | Testimony, application, one invitation |
 
-### 0–3 min · Read the passage
+### 2–3 min · Welcome & focus
 
-**Young Women — The five wise virgins:** Matthew 25:1-13
-**Young Men — Nephi:** 1 Nephi 4:6-7
+Name the doctrine again, then the question for the day: *Who am I becoming?*
 
-### 3–13 min · Discuss the hero
+### 15–18 min · Scripture-centered discussion
 
-*The five wise virgins:* Nobody could lend them oil at the door. What they had, they had gathered a drop at a time, beforehand.
+This is what SEAL is built for — a person, a moment, and a choice.
 
-*Nephi:* He went forward 'not knowing beforehand the things which I should do' — led by the Spirit one step at a time.
+**Young Women — The five wise virgins** · Matthew 25:1-13
 
-- What did they actually risk?
-- Which of this month's invitations were they living?
-- Where in your life is that same choice sitting in front of you?
+Nobody could lend them oil at the door. What they had, they had gathered a drop at a time, beforehand.
 
-### 13–19 min · Close the loop
+- **S — Scene:** What is happening in Matthew 25:1-13?
+- **E — Empathize:** How would you feel if you were The five wise virgins in that moment?
+- **A — About the Savior:** What does this teach you about Jesus Christ?
+- **L — Live it:** What will you do this week as a result?
+
+**Young Men — Nephi** · 1 Nephi 4:6-7
+
+He went forward 'not knowing beforehand the things which I should do' — led by the Spirit one step at a time.
+
+- **S — Scene:** What is happening in 1 Nephi 4:6-7?
+- **E — Empathize:** How would you feel if you were Nephi in that moment?
+- **A — About the Savior:** What does this teach you about Jesus Christ?
+- **L — Live it:** What will you do this week as a result?
+
+Don't skip **E**. "How would you feel if you were there?" is the question that turns
+The five wise virgins and Nephi from characters into people.
+
+### 3–5 min · Testimony, application, one invitation
 
 Bring back the invitations chosen on fast Sunday. Ask what happened — honestly, including where
-it didn't. This is the payoff for the whole month; protect these six minutes.
-
-### 19–22 min · Who am I becoming?
-
-Ask the question directly, let it sit, and close.
+it didn't. Then ask *Who am I becoming?* directly, let it sit, and close.
 
 > These two figures are **suggestions from this guide, not an official assignment.** Swap in
 > anyone who fits your class better, and follow the material the Church publishes for that month.
@@ -176,23 +228,24 @@ You will. Some Sundays quorum business eats ten minutes.
 **Never cut:** the scripture, the invitation, and your testimony. Those three fit in six minutes
 and are the lesson if everything else goes.
 
-**Cut first:** the second eternal truth, then the extra discussion questions, then the
-follow-up activity. Better to teach half a chapter well than to sprint through all of it.
+**Cut first:** questions — drop from four to two. SEAL still works with **S** and **L** alone if
+it must, though you lose the part that makes it land.
 
-**Do not** solve a time problem by talking faster or by skipping the moment where they choose an
-invitation — that choice is the point of the lesson.
+**Do not** solve a time problem by talking faster, or by skipping the moment where they choose an
+invitation — that choice is the objective.
 
 ---
 
 ## Preparation checklist
 
+- [ ] **Write the objective first** — what should they feel, do, or become? Not a topic.
 - [ ] Read chapter 5 of the guide all the way through, including the "What about ...?" answers
 - [ ] Read Galatians 5:25 in context
 - [ ] Check the January 2027 *For the Strength of Youth* magazine for this month's supplemental material
-- [ ] **Choose the one or two eternal truths you will actually teach** — before Sunday
+- [ ] **Choose the one doctrine you will teach** — before Sunday
+- [ ] Write your 2–4 strong questions and cut the fifth
 - [ ] Decide now what you will drop if you lose five minutes
 - [ ] Counsel with the quorum or class presidency — they lead, you support
-- [ ] Prepare one question you genuinely do not know the answer to
 - [ ] Know who in the room is having a hard month
 
 ---

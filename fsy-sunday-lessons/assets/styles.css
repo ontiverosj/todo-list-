@@ -257,3 +257,47 @@ table.runsheet td.t {
 .card.short p { margin: .5rem 0; }
 .card.short p:first-child { margin-top: 0; }
 .card.short p:last-child { margin-bottom: 0; }
+
+/* ---- objective ---- */
+.card.objective { border-left: 4px solid var(--accent); }
+.card.objective .oq {
+  font-style: italic; color: var(--muted); margin: 0 0 .6rem; font-size: .92rem;
+}
+.card.objective .ostem {
+  font-size: .74rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--muted); font-weight: 700; margin: 0 0 .3rem;
+}
+.card.objective .obj {
+  margin: 0 0 .9rem;
+  font-size: 1.02rem;
+  font-weight: 600;
+  border-left: 3px solid var(--accent);
+  padding-left: .8rem;
+}
+.card.objective .wk {
+  font-size: .88rem; margin: .3rem 0; color: var(--muted);
+}
+.card.objective .wk .bad, .card.objective .wk .good {
+  display: inline-block; min-width: 3.6rem;
+  font-size: .7rem; text-transform: uppercase; letter-spacing: .06em;
+  font-weight: 700; border-radius: 4px; padding: .1rem .35rem; margin-right: .4rem;
+}
+.card.objective .wk .bad  { color: #b3261e; background: #fbe9e7; }
+.card.objective .wk .good { color: var(--bless); background: var(--bless-soft); }
+@media (prefers-color-scheme: dark) {
+  .card.objective .wk .bad { color: #f2b8b5; background: #3b1f1d; }
+}
+
+/* ---- SEAL ---- */
+.card.seal { border-left: 4px solid var(--truth); }
+.card.seal > ul { list-style: none; padding-left: 0; }
+.card.seal > ul li { padding-left: 0; }
+.warn {
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: .55rem .7rem;
+  font-size: .88rem;
+  margin: .7rem 0 .4rem;
+}
+ul.seal-q { margin: .5rem 0; padding-left: 1.1rem; }
+ul.seal-q li { margin-top: .3rem; }

@@ -11,6 +11,50 @@
       "blockMinutes": 25,
       "teachMinutes": 22,
       "note": "Youth attend two consecutive 25-minute sessions: Sunday School (Come, Follow Me), then a 5-minute break, then Aaronic Priesthood quorum or Young Women class. The quorum/class block is 25 minutes and includes quorum or class business, so plan for about 20-22 minutes of actual lesson."
+    },
+    "method": {
+      "source": "Ward/stake teacher training.",
+      "objectiveQuestion": "What do you want members to feel, do, or become?",
+      "objectiveStem": "At the end of this lesson, the attendees will be able to:",
+      "objectiveWeakExample": "Learn about faith in Alma 32.",
+      "objectiveStrongExample": "Feel hope that faith can grow from simple efforts—plant one seed this week.",
+      "pattern": [
+        [
+          "2-3 min",
+          "Welcome & focus on one doctrine"
+        ],
+        [
+          "15-18 min",
+          "Scripture-centered discussion (2-4 strong questions)"
+        ],
+        [
+          "3-5 min",
+          "Testimony, application, one invitation"
+        ]
+      ],
+      "seal": [
+        [
+          "S",
+          "Scene",
+          "What is happening?"
+        ],
+        [
+          "E",
+          "Empathize",
+          "How would you feel if you were there?"
+        ],
+        [
+          "A",
+          "About the Savior",
+          "What did you learn about Him?"
+        ],
+        [
+          "L",
+          "Live it",
+          "What will you do as a result?"
+        ]
+      ],
+      "sealWarning": "Don't skip \"E\"—it turns analysis into feeling."
     }
   },
   "chapters": [
@@ -20,6 +64,7 @@
       "title": "God's plan is for you",
       "slug": "01-gods-plan-for-you",
       "scripture": "Alma 22:13",
+      "objective": "Feel that their life is not random—that God authored a plan with them in it—and name one hard thing they will face differently this week because of it.",
       "eternalTruths": [
         "Heavenly Father is the author of the plan. He is the Father of your spirit, and He loves you.",
         "Jesus Christ makes the plan possible.",
@@ -54,6 +99,7 @@
       "title": "God wants to communicate with you",
       "slug": "02-god-wants-to-communicate-with-you",
       "scripture": "Doctrine and Covenants 8:2-3",
+      "objective": "Feel that God already speaks to them—and act on one impression this week instead of waiting for a louder one.",
       "eternalTruths": [
         "The Spirit leads you to Heavenly Father and Jesus Christ.",
         "The Holy Ghost speaks to your mind and heart."
@@ -90,6 +136,7 @@
       "title": "You can help with God's work",
       "slug": "03-you-can-help-with-gods-work",
       "scripture": "Moses 1:39",
+      "objective": "Feel that God can use them now rather than later—and do one specific thing for one specific person this week.",
       "eternalTruths": [
         "God's work and glory is to bring to pass your immortality and eternal life.",
         "You can help with God's work by coming unto Christ and helping others do the same."
@@ -126,6 +173,7 @@
       "title": "Jesus Christ will help you",
       "slug": "04-jesus-christ-will-help-you",
       "scripture": "Psalm 147:3",
+      "objective": "Feel that repentance is relief rather than punishment—and bring one thing to the Savior this week instead of carrying it.",
       "eternalTruths": [
         "Jesus Christ will strengthen you. He will help you change your desires, your thoughts, and your actions.",
         "Repentance isn't punishment for sin; it is the way the Savior frees us from sin."
@@ -163,6 +211,7 @@
       "title": "Walk in God's light",
       "slug": "05-walk-in-gods-light",
       "scripture": "Galatians 5:25",
+      "objective": "Feel that the Spirit is worth protecting—and change one daily input this week that is crowding Him out.",
       "eternalTruths": [
         "You can have the Holy Ghost as a constant companion.",
         "Making good choices improves your ability to feel the Spirit."
@@ -199,6 +248,7 @@
       "title": "Love God, love your neighbor",
       "slug": "06-love-god-love-your-neighbor",
       "scripture": "Matthew 22:37-40",
+      "objective": "Feel that they are commanded to love someone specific, not everyone in general—and reach one person this week they would normally skip.",
       "eternalTruths": [
         "God loves you. He is your Father. His perfect love can inspire you to love Him.",
         "The two greatest of all commandments are to love God and love your neighbor.",
@@ -239,6 +289,7 @@
       "title": "Ordinances and covenants give you access to God's blessings",
       "slug": "07-ordinances-and-covenants-give-you-access-to-gods-blessings",
       "scripture": "Doctrine and Covenants 84:20",
+      "objective": "Feel that the sacrament is a weekly renewal rather than a routine—and come to it next Sunday having prepared one thing.",
       "eternalTruths": [
         "Ordinances point you to Jesus Christ.",
         "Covenants are a sign of God's love, trust, and expectations.",
@@ -278,6 +329,7 @@
       "title": "Temple ordinances and covenants give you greater access to God's blessings",
       "slug": "08-temple-ordinances-and-covenants",
       "scripture": "Doctrine and Covenants 95:8",
+      "objective": "Feel that the temple is for them now, not just someday—and take one concrete step toward the next ordinance this week.",
       "eternalTruths": [
         "The endowment is a gift of knowledge and power.",
         "The temple sealing unites couples and families for eternity."
@@ -316,6 +368,7 @@
       "title": "You are blessed by priesthood keys and authority",
       "slug": "09-you-are-blessed-by-priesthood",
       "scripture": "Matthew 16:18-19",
+      "objective": "Feel that priesthood authority already blesses their life this week—and fulfill one assignment completely rather than partly.",
       "eternalTruths": [
         "All priesthood keys and authority come through Jesus Christ.",
         "Jesus Christ has restored His priesthood in our day.",
@@ -354,6 +407,7 @@
       "title": "Your body is sacred",
       "slug": "10-your-body-is-sacred",
       "scripture": "1 Corinthians 6:18-20",
+      "objective": "Feel that their body is a gift rather than a problem—and make one choice this week that treats it that way.",
       "eternalTruths": [
         "Your body is in the image of God—the most glorious, majestic Being in the universe.",
         "Your soul is made up of your body and your spirit.",
@@ -394,6 +448,7 @@
       "title": "Truth will make you free",
       "slug": "11-truth-will-make-you-free",
       "scripture": "John 8:32",
+      "objective": "Feel that honest questions are welcome and answerable—and take one real question to a real source this week.",
       "eternalTruths": [
         "Heavenly Father wants His daughters and sons to always be learning.",
         "Living with integrity means you love what is right in the sight of God.",
@@ -432,6 +487,7 @@
       "title": "Jesus Christ brings joy",
       "slug": "12-jesus-christ-brings-joy",
       "scripture": "Doctrine and Covenants 101:36",
+      "objective": "Feel that joy is available to them even in a hard week—and do one thing this week that brings joy to someone else.",
       "eternalTruths": [
         "You are intended to have happiness and joy.",
         "Joy doesn't come from your circumstances; it comes from following Jesus Christ.",
