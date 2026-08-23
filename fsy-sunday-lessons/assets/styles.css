@@ -1,0 +1,206 @@
+/* FSY Sunday Lessons — no dependencies, no build step, works offline. */
+
+:root {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --border: #e4e0d7;
+  --text: #23211d;
+  --muted: #6d675d;
+  --accent: #1f4e79;
+  --accent-soft: #eaf1f8;
+  --truth: #1f4e79;
+  --invite: #8a5a1a;
+  --invite-soft: #fbf2e4;
+  --bless: #2c6e49;
+  --bless-soft: #e8f3ec;
+  --radius: 10px;
+  --maxw: 780px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181c;
+    --surface: #1e2126;
+    --border: #333840;
+    --text: #e8e6e1;
+    --muted: #9b968c;
+    --accent: #7db3e0;
+    --accent-soft: #1c2b38;
+    --truth: #7db3e0;
+    --invite: #d7a463;
+    --invite-soft: #2e2519;
+    --bless: #7cc59a;
+    --bless-soft: #1a2c22;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 1rem 4rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: var(--maxw); margin: 0 auto; }
+
+/* ---- header ---- */
+header.site {
+  padding: 2rem 0 1.25rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+header.site h1 {
+  margin: 0 0 .3rem;
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
+header.site p { margin: 0; color: var(--muted); font-size: .92rem; }
+
+/* ---- this month callout ---- */
+.now {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  margin-bottom: 1.75rem;
+}
+.now .label {
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--muted);
+  font-weight: 700;
+}
+.now h2 { margin: .3rem 0 .15rem; font-size: 1.15rem; }
+.now h2 a { color: var(--text); text-decoration: none; }
+.now h2 a:hover { text-decoration: underline; }
+.now .ref { color: var(--muted); font-size: .88rem; }
+
+/* ---- chapter list ---- */
+h2.section {
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--muted);
+  margin: 2rem 0 .75rem;
+}
+
+ol.chapters { list-style: none; margin: 0; padding: 0; }
+ol.chapters li { margin-bottom: .5rem; }
+
+a.chapter {
+  display: flex;
+  gap: .9rem;
+  align-items: baseline;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: .8rem 1rem;
+  text-decoration: none;
+  color: inherit;
+}
+a.chapter:hover { border-color: var(--accent); }
+a.chapter[aria-current="true"] { border-color: var(--accent); border-left-width: 4px; }
+
+a.chapter .num {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--accent);
+  min-width: 1.5rem;
+}
+a.chapter .body { flex: 1; min-width: 0; }
+a.chapter .title { font-weight: 600; display: block; }
+a.chapter .meta { color: var(--muted); font-size: .82rem; }
+
+/* ---- detail ---- */
+.back {
+  display: inline-block;
+  margin: 1.5rem 0 .5rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: .9rem;
+}
+.back:hover { text-decoration: underline; }
+
+.detail h1 { font-size: 1.55rem; margin: .2rem 0 .4rem; letter-spacing: -0.01em; }
+.detail .kicker {
+  font-size: .74rem; text-transform: uppercase; letter-spacing: .09em;
+  color: var(--muted); font-weight: 700;
+}
+.detail .anchor { color: var(--muted); margin: 0 0 1.5rem; }
+.detail .anchor a { color: var(--accent); }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+}
+.card > h3 {
+  margin: 0 0 .6rem;
+  font-size: .76rem;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.card ul, .card ol { margin: 0; padding-left: 1.25rem; }
+.card li + li { margin-top: .45rem; }
+
+.card.truths { border-left: 4px solid var(--truth); }
+.card.truths > h3 { color: var(--truth); }
+.card.invites { border-left: 4px solid var(--invite); background: var(--invite-soft); }
+.card.invites > h3 { color: var(--invite); }
+.card.blessings { border-left: 4px solid var(--bless); background: var(--bless-soft); }
+.card.blessings > h3 { color: var(--bless); }
+
+/* ---- sunday plan ---- */
+.sunday {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+}
+.sunday h3 { margin: 0 0 .1rem; font-size: 1.02rem; }
+.sunday .when {
+  font-size: .74rem; text-transform: uppercase; letter-spacing: .09em;
+  color: var(--muted); font-weight: 700;
+}
+.sunday p:last-child { margin-bottom: 0; }
+
+.hero { margin-top: .9rem; padding-top: .9rem; border-top: 1px dashed var(--border); }
+.hero h4 { margin: 0 0 .2rem; font-size: .95rem; }
+.hero .ref { color: var(--muted); font-size: .85rem; }
+
+details.qa { margin-top: .5rem; }
+details.qa summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+details.qa ul { margin-top: .6rem; }
+
+.note {
+  font-size: .85rem;
+  color: var(--muted);
+  border-left: 3px solid var(--border);
+  padding-left: .85rem;
+  margin: 1.25rem 0;
+}
+
+footer.site {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: .82rem;
+  color: var(--muted);
+}
+footer.site a { color: var(--accent); }
+
+@media print {
+  body { background: #fff; color: #000; }
+  .back, header.site p, footer.site, .now { display: none; }
+  .card, .sunday { break-inside: avoid; border-color: #ccc; }
+  a { text-decoration: none; color: #000; }
+}

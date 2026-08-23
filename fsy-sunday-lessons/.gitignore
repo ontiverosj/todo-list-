@@ -1,0 +1,14 @@
+# Screenshots / scratch
+*.png
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node (this project has no dependencies, but just in case)
+node_modules/
+npm-debug.log*
