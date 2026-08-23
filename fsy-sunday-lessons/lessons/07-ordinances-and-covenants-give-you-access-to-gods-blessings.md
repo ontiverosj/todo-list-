@@ -9,6 +9,10 @@ Every chapter of the guide is built from three things: **eternal truths**, **inv
 and **promised blessings**. Teach them in that order. The truth is *why*, the invitation is
 *what to do*, and the blessing is *what God promises in return*.
 
+> **You have about 20 minutes.** The quorum or class block is 25 minutes and includes
+> quorum or class business. Every run sheet below is built for roughly 22 minutes of teaching.
+> That is not enough time to cover a whole chapter — so don't try to.
+
 ---
 
 ## The chapter in one page
@@ -34,7 +38,8 @@ and **promised blessings**. Teach them in that order. The truth is *why*, the in
 
 ### "What about ...?" questions in this chapter
 
-The guide answers these directly. Read them before you teach — one of them is probably already on someone's mind.
+The guide answers these directly. Read them before you teach — one of them is probably
+already on someone's mind, and any one of them can carry a whole mid-month Sunday.
 
 - Can I be a good follower of Jesus Christ without ordinances and covenants?
 - I haven't always been faithful to my covenants. Is there hope for me?
@@ -43,90 +48,145 @@ The guide answers these directly. Read them before you teach — one of them is 
 
 ## Fast Sunday — the anchor lesson
 
-This is the lesson that introduces the month. Everything else this month refers back to it.
-Aim to get through all 3 eternal truths, but do not sacrifice one honest
-discussion to cover all of them.
+Introduces the month. Everything else this month refers back to it.
 
-**Open with the scripture.** Read Doctrine and Covenants 84:20 together. Ask what it has to do with
-"Ordinances and covenants give you access to God's blessings".
+| Time | Segment |
+|------|---------|
+| 0–2 min | Open with the scripture |
+| 2–12 min | One or two eternal truths |
+| 12–18 min | Extend the invitations |
+| 18–22 min | Promised blessings and testimony |
 
-**Teach the eternal truths.** For each one, ask a question rather than making a statement:
+### 0–2 min · Open with the scripture
 
-- *Ordinances point you to Jesus Christ.*
-  - Where have you seen this be true?
-  - What would change this week if you fully believed it?
-- *Covenants are a sign of God's love, trust, and expectations.*
-  - Where have you seen this be true?
-  - What would change this week if you fully believed it?
-- *You make covenants with God when you are baptized and confirmed and when you partake of the sacrament.*
-  - Where have you seen this be true?
-  - What would change this week if you fully believed it?
+Read **Doctrine and Covenants 84:20** together. One question: what does this have to do with
+"Ordinances and covenants give you access to God's blessings"? Take two or three answers and move on — this is a door, not the room.
 
-**Extend the invitations.** Read them from the guide, in the guide's own words:
+### 2–12 min · One or two eternal truths
+
+Pick the one or two that matter most for *your* class this month:
+
+- Ordinances point you to Jesus Christ.
+- Covenants are a sign of God's love, trust, and expectations.
+- You make covenants with God when you are baptized and confirmed and when you partake of the sacrament.
+
+**One truth taught well beats all of them mentioned in passing.** In ten minutes you get one
+real discussion, maybe two. Choose before Sunday; don't decide in the room.
+
+For whichever you choose, ask rather than tell:
+
+- Where have you seen this be true?
+- What would change this week if you fully believed it?
+
+### 12–18 min · Extend the invitations
+
+Read them in the guide's own words:
 
 1. Treat the sacrament like a sacred gift.
 2. Look for the Savior in the ordinances.
 3. Let your covenants guide your actions.
 
-Then ask each young person to pick **one** to work on this month. One. Not all of them.
-Write them down — you will come back to these on the last Sunday.
+Then each young person picks **one** to work on this month. One — not all of them.
+Write them down and keep the list; you come back to it on the last Sunday.
 
-**Name the promised blessings.** Close by reading what God actually promises:
+### 18–22 min · Promised blessings and testimony
+
+Read what God actually promises:
 
 - You can have power to overcome temptation and trials.
 - You can be clean and forgiven.
 - You can have the Holy Ghost with you always.
 - You can have the support of God's covenant people.
 
-**Bear testimony** of the Savior, briefly, and end.
+Bear testimony of the Savior — a minute, not five — and end on time.
 
 ---
 
 ## Mid-month Sundays — support and application
 
-Use the March 2027 issue of the *For the Strength of Youth* magazine, which carries the
-supplemental material for this chapter. See the [magazine in Gospel Library](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng).
+Use the March 2027 issue of the *For the Strength of Youth* magazine, which carries this
+chapter's supplemental material. See the [magazine in Gospel Library](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng).
 
-These weeks are for **application**, not new doctrine. Good shapes for these lessons:
+These weeks are for **application**, not new doctrine. Pick *one* main activity — the budget
+below only fits one.
 
-- Have a young person teach one of the invitations from their own experience.
-- Take one "What about ...?" question above and work through the guide's answer together.
-- Do the invitation, don't just discuss it — service, family history, temple prep, a written testimony.
-- Follow up honestly: "How is the invitation you picked going?" Expect some to say badly. That is useful.
+| Time | Segment |
+|------|---------|
+| 0–3 min | Follow up on the invitations |
+| 3–18 min | One activity (pick a single option below) |
+| 18–22 min | Recommit and testify |
+
+### 0–3 min · Follow up
+
+"How is the invitation you picked going?" Expect some to say badly. That is the useful answer —
+don't rush past it.
+
+### 3–18 min · Pick one
+
+- Have a young person teach one of this month's invitations from their own experience.
+- Take one "What about ...?" question — *Can I be a good follower of Jesus Christ without ordinances and covenants?* / *I haven't always been faithful to my covenants. Is there hope for me?* — and work through the guide's answer together.
+- Do the invitation instead of discussing it: service, family history, temple prep, writing a testimony.
+- Take one article from this month's magazine and discuss what it asks of you.
+
+### 18–22 min · Recommit and testify
+
+Back to the invitation each person chose. What is the next specific step this week? Close briefly.
 
 ---
 
 ## Last Sunday — scripture heroes
 
-The final Sunday of the month looks at people in the scriptures who lived this principle.
-Young women study women in the scriptures; young men study men. The point is the question
-Elder Homer framed: *Who am I? Who am I becoming?*
+People in the scriptures who lived this principle. Young women study women; young men study men.
+The question underneath it, as Elder Homer framed it: *Who am I? Who am I becoming?*
 
-### Young Women — Hannah
+| Time | Segment |
+|------|---------|
+| 0–3 min | Read the passage |
+| 3–13 min | Discuss the hero |
+| 13–19 min | Close the loop on the month |
+| 19–22 min | Who am I becoming? |
 
-**Read:** 1 Samuel 1:11, 26-28
+### 0–3 min · Read the passage
 
-She made a covenant in the depths of her grief and then kept it when the blessing finally came.
+**Young Women — Hannah:** 1 Samuel 1:11, 26-28
+**Young Men — Alma at the Waters of Mormon:** Mosiah 18:8-10
 
-- What did she actually risk?
-- Which of this month's invitations was she living?
+### 3–13 min · Discuss the hero
+
+*Hannah:* She made a covenant in the depths of her grief and then kept it when the blessing finally came.
+
+*Alma at the Waters of Mormon:* He named out loud what baptism actually commits you to before anyone stepped into the water.
+
+- What did they actually risk?
+- Which of this month's invitations were they living?
 - Where in your life is that same choice sitting in front of you?
 
-### Young Men — Alma at the Waters of Mormon
+### 13–19 min · Close the loop
 
-**Read:** Mosiah 18:8-10
+Bring back the invitations chosen on fast Sunday. Ask what happened — honestly, including where
+it didn't. This is the payoff for the whole month; protect these six minutes.
 
-He named out loud what baptism actually commits you to before anyone stepped into the water.
+### 19–22 min · Who am I becoming?
 
-- What did he actually risk?
-- Which of this month's invitations was he living?
-- Where in your life is that same choice sitting in front of you?
-
-**Close the loop.** Bring back the invitations they chose on fast Sunday. Ask what happened.
-Then ask what they want to carry into next month.
+Ask the question directly, let it sit, and close.
 
 > These two figures are **suggestions from this guide, not an official assignment.** Swap in
 > anyone who fits your class better, and follow the material the Church publishes for that month.
+
+---
+
+## When you run short
+
+You will. Some Sundays quorum business eats ten minutes.
+
+**Never cut:** the scripture, the invitation, and your testimony. Those three fit in six minutes
+and are the lesson if everything else goes.
+
+**Cut first:** the second eternal truth, then the extra discussion questions, then the
+follow-up activity. Better to teach half a chapter well than to sprint through all of it.
+
+**Do not** solve a time problem by talking faster or by skipping the moment where they choose an
+invitation — that choice is the point of the lesson.
 
 ---
 
@@ -135,7 +195,8 @@ Then ask what they want to carry into next month.
 - [ ] Read chapter 7 of the guide all the way through, including the "What about ...?" answers
 - [ ] Read Doctrine and Covenants 84:20 in context
 - [ ] Check the March 2027 *For the Strength of Youth* magazine for this month's supplemental material
-- [ ] Decide which one or two eternal truths matter most for *your* class this month
+- [ ] **Choose the one or two eternal truths you will actually teach** — before Sunday
+- [ ] Decide now what you will drop if you lose five minutes
 - [ ] Counsel with the quorum or class presidency — they lead, you support
 - [ ] Prepare one question you genuinely do not know the answer to
 - [ ] Know who in the room is having a hard month

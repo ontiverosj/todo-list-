@@ -7,7 +7,12 @@ window.FSY_DATA = {
     "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth?lang=eng",
     "magazineUrl": "https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng",
     "gospelLibraryLink": "gospellibrary://nav/fsy-sunday-lessons",
-    "note": "Twelve chapters, one studied per month, in Aaronic Priesthood quorums and Young Women classes."
+    "note": "Twelve chapters, one studied per month, in Aaronic Priesthood quorums and Young Women classes.",
+    "format": {
+      "blockMinutes": 25,
+      "teachMinutes": 22,
+      "note": "Youth attend two consecutive 25-minute sessions: Sunday School (Come, Follow Me), then a 5-minute break, then Aaronic Priesthood quorum or Young Women class. The quorum/class block is 25 minutes and includes quorum or class business, so plan for about 20-22 minutes of actual lesson."
+    }
   },
   "chapters": [
     {

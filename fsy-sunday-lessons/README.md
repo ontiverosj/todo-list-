@@ -33,24 +33,38 @@ it just works.
 
 ## How the lessons are structured
 
+**Each lesson is 20–25 minutes, every Sunday.** The quorum or class block is 25 minutes and
+includes quorum or class business, so every outline here is a run sheet budgeted for about
+22 minutes of actual teaching — with the segments timed, an explicit *when you run short*
+section, and guidance on what to cut first. You cannot cover a whole chapter in that time, and
+the lessons are written on the assumption that you won't try.
+
 Every chapter of the guide contains three things — **eternal truths, invitations, and promised
 blessings.** Teach them in that order: the truth is *why*, the invitation is *what to do*, and
-the blessing is *what God promises in return*.
+the blessing is *what God promises in return*. With 20 minutes you get one eternal truth taught
+well, maybe two — so the outlines have you choose which ones before Sunday rather than in
+the room.
 
 The month then follows the published cadence:
 
 - **Fast Sunday — the anchor lesson.** Introduce the month's chapter. Youth engage with the
   guide, study the eternal truths, accept invitations, and consider the promised blessings.
+  *(2 min scripture / 10 min one or two eternal truths / 6 min invitations / 4 min blessings
+  and testimony.)*
 - **Mid-month Sundays — support.** Use that month's *For the Strength of Youth* magazine, which
   carries the supplemental material. These weeks are for application, not new doctrine.
+  *(3 min follow-up / 15 min a single activity / 4 min recommit.)*
 - **Last Sunday — scripture heroes.** People in the scriptures who lived the month's principle.
   Young women study women; young men study men. *Who am I? Who am I becoming?*
+  *(3 min passage / 10 min discussion / 6 min closing the loop on the month / 3 min reflection.)*
 
-Each lesson file also carries suggested scripture heroes and a preparation checklist.
+Each lesson file also carries suggested scripture heroes, a *when you run short* section, and a
+preparation checklist.
 
 > On Sundays, youth attend two consecutive 25-minute sessions: Sunday School using *Come, Follow
 > Me*, then — after a five-minute break — Aaronic Priesthood quorum or Young Women class meetings,
-> which is where this material is used.
+> which is where this material is used. Session length is set in `curriculum.format` in
+> `data/chapters.json` if your block runs differently.
 
 ## Editing
 

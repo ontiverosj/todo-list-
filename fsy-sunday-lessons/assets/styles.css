@@ -204,3 +204,56 @@ footer.site a { color: var(--accent); }
   .card, .sunday { break-inside: avoid; border-color: #ccc; }
   a { text-decoration: none; color: #000; }
 }
+
+/* ---- time budgeting ---- */
+.timebox {
+  background: var(--invite-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--invite);
+  border-radius: var(--radius);
+  padding: .85rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: .92rem;
+}
+
+table.runsheet {
+  width: 100%;
+  border-collapse: collapse;
+  margin: .75rem 0 1rem;
+  font-size: .9rem;
+}
+table.runsheet td {
+  border-top: 1px solid var(--border);
+  padding: .4rem .5rem .4rem 0;
+  vertical-align: top;
+}
+table.runsheet tr:first-child td { border-top: none; }
+table.runsheet td.t {
+  white-space: nowrap;
+  width: 5.5rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.seg { margin-top: .9rem; padding-top: .8rem; border-top: 1px dashed var(--border); }
+.seg .segh { font-weight: 600; margin-bottom: .35rem; }
+.seg .segt {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 4px;
+  padding: .1rem .4rem;
+  margin-right: .3rem;
+}
+.seg p { margin: .4rem 0; }
+.seg ul { margin: .4rem 0; padding-left: 1.25rem; }
+
+.card.short { border-left: 4px solid var(--invite); }
+.card.short p { margin: .5rem 0; }
+.card.short p:first-child { margin-top: 0; }
+.card.short p:last-child { margin-bottom: 0; }

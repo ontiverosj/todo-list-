@@ -6,7 +6,12 @@
     "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth?lang=eng",
     "magazineUrl": "https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng",
     "gospelLibraryLink": "gospellibrary://nav/fsy-sunday-lessons",
-    "note": "Twelve chapters, one studied per month, in Aaronic Priesthood quorums and Young Women classes."
+    "note": "Twelve chapters, one studied per month, in Aaronic Priesthood quorums and Young Women classes.",
+    "format": {
+      "blockMinutes": 25,
+      "teachMinutes": 22,
+      "note": "Youth attend two consecutive 25-minute sessions: Sunday School (Come, Follow Me), then a 5-minute break, then Aaronic Priesthood quorum or Young Women class. The quorum/class block is 25 minutes and includes quorum or class business, so plan for about 20-22 minutes of actual lesson."
+    }
   },
   "chapters": [
     {
@@ -31,8 +36,16 @@
       ],
       "questionsAndAnswers": [],
       "heroes": {
-        "youngWomen": { "name": "Eve", "reference": "Moses 5:10-11", "why": "She understood the plan well enough to call the Fall a blessing, and rejoiced in the redemption of Christ." },
-        "youngMen": { "name": "Jacob", "reference": "2 Nephi 9:6-13", "why": "He taught the plan of salvation plainly, tying the Fall, the Atonement, and the Resurrection together." }
+        "youngWomen": {
+          "name": "Eve",
+          "reference": "Moses 5:10-11",
+          "why": "She understood the plan well enough to call the Fall a blessing, and rejoiced in the redemption of Christ."
+        },
+        "youngMen": {
+          "name": "Jacob",
+          "reference": "2 Nephi 9:6-13",
+          "why": "He taught the plan of salvation plainly, tying the Fall, the Atonement, and the Resurrection together."
+        }
       }
     },
     {
@@ -59,8 +72,16 @@
         "Why do other people have greater spiritual experiences than I do?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Mary", "reference": "Luke 1:26-38", "why": "She received a message that reshaped her whole life and answered, 'Be it unto me according to thy word.'" },
-        "youngMen": { "name": "Samuel", "reference": "1 Samuel 3:1-10", "why": "He had to learn to recognize a voice he did not yet know, then answered, 'Speak; for thy servant heareth.'" }
+        "youngWomen": {
+          "name": "Mary",
+          "reference": "Luke 1:26-38",
+          "why": "She received a message that reshaped her whole life and answered, 'Be it unto me according to thy word.'"
+        },
+        "youngMen": {
+          "name": "Samuel",
+          "reference": "1 Samuel 3:1-10",
+          "why": "He had to learn to recognize a voice he did not yet know, then answered, 'Speak; for thy servant heareth.'"
+        }
       }
     },
     {
@@ -87,8 +108,16 @@
         "Can God really use me in His work?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Abish", "reference": "Alma 19:16-17", "why": "She had been converted for years and said nothing; when the moment came, she was the one who gathered the people." },
-        "youngMen": { "name": "Ammon", "reference": "Alma 17:23-25", "why": "He asked to be a servant first. The teaching came after the serving." }
+        "youngWomen": {
+          "name": "Abish",
+          "reference": "Alma 19:16-17",
+          "why": "She had been converted for years and said nothing; when the moment came, she was the one who gathered the people."
+        },
+        "youngMen": {
+          "name": "Ammon",
+          "reference": "Alma 17:23-25",
+          "why": "He asked to be a servant first. The teaching came after the serving."
+        }
       }
     },
     {
@@ -116,8 +145,16 @@
         "I'm trying to repent, but I keep making the same mistakes. What should I do?"
       ],
       "heroes": {
-        "youngWomen": { "name": "The woman healed by touching His garment", "reference": "Mark 5:25-34", "why": "Twelve years of failed remedies, and she still believed reaching Him would be enough. It was." },
-        "youngMen": { "name": "Alma the Younger", "reference": "Alma 36:17-20", "why": "The change was not gradual. He remembered one name, and the pain was replaced with joy." }
+        "youngWomen": {
+          "name": "The woman healed by touching His garment",
+          "reference": "Mark 5:25-34",
+          "why": "Twelve years of failed remedies, and she still believed reaching Him would be enough. It was."
+        },
+        "youngMen": {
+          "name": "Alma the Younger",
+          "reference": "Alma 36:17-20",
+          "why": "The change was not gradual. He remembered one name, and the pain was replaced with joy."
+        }
       }
     },
     {
@@ -144,8 +181,16 @@
         "What is pornography? Why should I avoid it?"
       ],
       "heroes": {
-        "youngWomen": { "name": "The five wise virgins", "reference": "Matthew 25:1-13", "why": "Nobody could lend them oil at the door. What they had, they had gathered a drop at a time, beforehand." },
-        "youngMen": { "name": "Nephi", "reference": "1 Nephi 4:6-7", "why": "He went forward 'not knowing beforehand the things which I should do' — led by the Spirit one step at a time." }
+        "youngWomen": {
+          "name": "The five wise virgins",
+          "reference": "Matthew 25:1-13",
+          "why": "Nobody could lend them oil at the door. What they had, they had gathered a drop at a time, beforehand."
+        },
+        "youngMen": {
+          "name": "Nephi",
+          "reference": "1 Nephi 4:6-7",
+          "why": "He went forward 'not knowing beforehand the things which I should do' — led by the Spirit one step at a time."
+        }
       }
     },
     {
@@ -176,8 +221,16 @@
         "What can I do if my home is not a place of love?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Ruth", "reference": "Ruth 1:16-17", "why": "She bound herself to a grieving woman with no advantage to gain from it: 'thy people shall be my people.'" },
-        "youngMen": { "name": "Jonathan", "reference": "1 Samuel 18:1-4; 20:16-17", "why": "He loved David enough to protect the man who would take the throne he stood to inherit." }
+        "youngWomen": {
+          "name": "Ruth",
+          "reference": "Ruth 1:16-17",
+          "why": "She bound herself to a grieving woman with no advantage to gain from it: 'thy people shall be my people.'"
+        },
+        "youngMen": {
+          "name": "Jonathan",
+          "reference": "1 Samuel 18:1-4; 20:16-17",
+          "why": "He loved David enough to protect the man who would take the throne he stood to inherit."
+        }
       }
     },
     {
@@ -207,8 +260,16 @@
         "I haven't always been faithful to my covenants. Is there hope for me?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Hannah", "reference": "1 Samuel 1:11, 26-28", "why": "She made a covenant in the depths of her grief and then kept it when the blessing finally came." },
-        "youngMen": { "name": "Alma at the Waters of Mormon", "reference": "Mosiah 18:8-10", "why": "He named out loud what baptism actually commits you to before anyone stepped into the water." }
+        "youngWomen": {
+          "name": "Hannah",
+          "reference": "1 Samuel 1:11, 26-28",
+          "why": "She made a covenant in the depths of her grief and then kept it when the blessing finally came."
+        },
+        "youngMen": {
+          "name": "Alma at the Waters of Mormon",
+          "reference": "Mosiah 18:8-10",
+          "why": "He named out loud what baptism actually commits you to before anyone stepped into the water."
+        }
       }
     },
     {
@@ -237,8 +298,16 @@
         "Do I need to be perfect to make temple covenants?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Anna", "reference": "Luke 2:36-38", "why": "She 'departed not from the temple' — and was there on the day the Lord Himself was brought in." },
-        "youngMen": { "name": "Solomon", "reference": "1 Kings 8:22-30", "why": "He built the house and then prayed that the Lord's eyes would be open toward it night and day." }
+        "youngWomen": {
+          "name": "Anna",
+          "reference": "Luke 2:36-38",
+          "why": "She 'departed not from the temple' — and was there on the day the Lord Himself was brought in."
+        },
+        "youngMen": {
+          "name": "Solomon",
+          "reference": "1 Kings 8:22-30",
+          "why": "He built the house and then prayed that the Lord's eyes would be open toward it night and day."
+        }
       }
     },
     {
@@ -267,8 +336,16 @@
         "How do men and women serve with priesthood authority?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Miriam", "reference": "Exodus 15:20-21; Micah 6:4", "why": "The Lord names her alongside Moses and Aaron as one of the three He sent to lead Israel." },
-        "youngMen": { "name": "Peter", "reference": "Matthew 16:18-19; Acts 3:6-8", "why": "He received the keys, and then used the authority — 'such as I have give I thee.'" }
+        "youngWomen": {
+          "name": "Miriam",
+          "reference": "Exodus 15:20-21; Micah 6:4",
+          "why": "The Lord names her alongside Moses and Aaron as one of the three He sent to lead Israel."
+        },
+        "youngMen": {
+          "name": "Peter",
+          "reference": "Matthew 16:18-19; Acts 3:6-8",
+          "why": "He received the keys, and then used the authority — 'such as I have give I thee.'"
+        }
       }
     },
     {
@@ -299,8 +376,16 @@
         "I was abused, and I feel ashamed. Am I guilty of sin?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Esther", "reference": "Esther 4:14-16", "why": "She fasted, prepared, and then put her whole physical self on the line for her people." },
-        "youngMen": { "name": "Joseph in Egypt", "reference": "Genesis 39:7-12", "why": "He did not negotiate with the temptation. He left his coat behind and ran." }
+        "youngWomen": {
+          "name": "Esther",
+          "reference": "Esther 4:14-16",
+          "why": "She fasted, prepared, and then put her whole physical self on the line for her people."
+        },
+        "youngMen": {
+          "name": "Joseph in Egypt",
+          "reference": "Genesis 39:7-12",
+          "why": "He did not negotiate with the temptation. He left his coat behind and ran."
+        }
       }
     },
     {
@@ -329,8 +414,16 @@
         "How can I stand up for what is right without offending those who have different beliefs?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Deborah", "reference": "Judges 4:4-9", "why": "She judged Israel and told Barak the truth to his face, including the part he did not want to hear." },
-        "youngMen": { "name": "Abinadi", "reference": "Mosiah 13:1-9", "why": "One convert, and he never saw him. He delivered the message anyway." }
+        "youngWomen": {
+          "name": "Deborah",
+          "reference": "Judges 4:4-9",
+          "why": "She judged Israel and told Barak the truth to his face, including the part he did not want to hear."
+        },
+        "youngMen": {
+          "name": "Abinadi",
+          "reference": "Mosiah 13:1-9",
+          "why": "One convert, and he never saw him. He delivered the message anyway."
+        }
       }
     },
     {
@@ -358,8 +451,16 @@
         "Why is there so much suffering in the world?"
       ],
       "heroes": {
-        "youngWomen": { "name": "Mary Magdalene", "reference": "John 20:11-18", "why": "She wept at an empty tomb and became the first witness of the Resurrection." },
-        "youngMen": { "name": "Lehi", "reference": "1 Nephi 8:10-12", "why": "He tasted the fruit and his first instinct was to want his family to have it too." }
+        "youngWomen": {
+          "name": "Mary Magdalene",
+          "reference": "John 20:11-18",
+          "why": "She wept at an empty tomb and became the first witness of the Resurrection."
+        },
+        "youngMen": {
+          "name": "Lehi",
+          "reference": "1 Nephi 8:10-12",
+          "why": "He tasted the fruit and his first instinct was to want his family to have it too."
+        }
       }
     }
   ]

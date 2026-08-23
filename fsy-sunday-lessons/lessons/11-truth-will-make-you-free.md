@@ -9,6 +9,10 @@ Every chapter of the guide is built from three things: **eternal truths**, **inv
 and **promised blessings**. Teach them in that order. The truth is *why*, the invitation is
 *what to do*, and the blessing is *what God promises in return*.
 
+> **You have about 20 minutes.** The quorum or class block is 25 minutes and includes
+> quorum or class business. Every run sheet below is built for roughly 22 minutes of teaching.
+> That is not enough time to cover a whole chapter — so don't try to.
+
 ---
 
 ## The chapter in one page
@@ -33,7 +37,8 @@ and **promised blessings**. Teach them in that order. The truth is *why*, the in
 
 ### "What about ...?" questions in this chapter
 
-The guide answers these directly. Read them before you teach — one of them is probably already on someone's mind.
+The guide answers these directly. Read them before you teach — one of them is probably
+already on someone's mind, and any one of them can carry a whole mid-month Sunday.
 
 - Is it wrong to have questions about the Church? How can I find answers?
 - How can I stand up for what is right without offending those who have different beliefs?
@@ -42,89 +47,144 @@ The guide answers these directly. Read them before you teach — one of them is 
 
 ## Fast Sunday — the anchor lesson
 
-This is the lesson that introduces the month. Everything else this month refers back to it.
-Aim to get through all 3 eternal truths, but do not sacrifice one honest
-discussion to cover all of them.
+Introduces the month. Everything else this month refers back to it.
 
-**Open with the scripture.** Read John 8:32 together. Ask what it has to do with
-"Truth will make you free".
+| Time | Segment |
+|------|---------|
+| 0–2 min | Open with the scripture |
+| 2–12 min | One or two eternal truths |
+| 12–18 min | Extend the invitations |
+| 18–22 min | Promised blessings and testimony |
 
-**Teach the eternal truths.** For each one, ask a question rather than making a statement:
+### 0–2 min · Open with the scripture
 
-- *Heavenly Father wants His daughters and sons to always be learning.*
-  - Where have you seen this be true?
-  - What would change this week if you fully believed it?
-- *Living with integrity means you love what is right in the sight of God.*
-  - Where have you seen this be true?
-  - What would change this week if you fully believed it?
-- *You have something precious to share.*
-  - Where have you seen this be true?
-  - What would change this week if you fully believed it?
+Read **John 8:32** together. One question: what does this have to do with
+"Truth will make you free"? Take two or three answers and move on — this is a door, not the room.
 
-**Extend the invitations.** Read them from the guide, in the guide's own words:
+### 2–12 min · One or two eternal truths
+
+Pick the one or two that matter most for *your* class this month:
+
+- Heavenly Father wants His daughters and sons to always be learning.
+- Living with integrity means you love what is right in the sight of God.
+- You have something precious to share.
+
+**One truth taught well beats all of them mentioned in passing.** In ten minutes you get one
+real discussion, maybe two. Choose before Sunday; don't decide in the room.
+
+For whichever you choose, ask rather than tell:
+
+- Where have you seen this be true?
+- What would change this week if you fully believed it?
+
+### 12–18 min · Extend the invitations
+
+Read them in the guide's own words:
 
 1. Always be learning.
 2. Learn spiritual truths.
 3. Live with integrity.
 
-Then ask each young person to pick **one** to work on this month. One. Not all of them.
-Write them down — you will come back to these on the last Sunday.
+Then each young person picks **one** to work on this month. One — not all of them.
+Write them down and keep the list; you come back to it on the last Sunday.
 
-**Name the promised blessings.** Close by reading what God actually promises:
+### 18–22 min · Promised blessings and testimony
+
+Read what God actually promises:
 
 - Education increases your ability to serve the Lord.
 - Honesty brings peace and self-respect.
 - When you stand up for the teachings of Jesus Christ, He stands with you.
 
-**Bear testimony** of the Savior, briefly, and end.
+Bear testimony of the Savior — a minute, not five — and end on time.
 
 ---
 
 ## Mid-month Sundays — support and application
 
-Use the July 2027 issue of the *For the Strength of Youth* magazine, which carries the
-supplemental material for this chapter. See the [magazine in Gospel Library](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng).
+Use the July 2027 issue of the *For the Strength of Youth* magazine, which carries this
+chapter's supplemental material. See the [magazine in Gospel Library](https://www.churchofjesuschrist.org/study/magazines/for-the-strength-of-youth?lang=eng).
 
-These weeks are for **application**, not new doctrine. Good shapes for these lessons:
+These weeks are for **application**, not new doctrine. Pick *one* main activity — the budget
+below only fits one.
 
-- Have a young person teach one of the invitations from their own experience.
-- Take one "What about ...?" question above and work through the guide's answer together.
-- Do the invitation, don't just discuss it — service, family history, temple prep, a written testimony.
-- Follow up honestly: "How is the invitation you picked going?" Expect some to say badly. That is useful.
+| Time | Segment |
+|------|---------|
+| 0–3 min | Follow up on the invitations |
+| 3–18 min | One activity (pick a single option below) |
+| 18–22 min | Recommit and testify |
+
+### 0–3 min · Follow up
+
+"How is the invitation you picked going?" Expect some to say badly. That is the useful answer —
+don't rush past it.
+
+### 3–18 min · Pick one
+
+- Have a young person teach one of this month's invitations from their own experience.
+- Take one "What about ...?" question — *Is it wrong to have questions about the Church? How can I find answers?* / *How can I stand up for what is right without offending those who have different beliefs?* — and work through the guide's answer together.
+- Do the invitation instead of discussing it: service, family history, temple prep, writing a testimony.
+- Take one article from this month's magazine and discuss what it asks of you.
+
+### 18–22 min · Recommit and testify
+
+Back to the invitation each person chose. What is the next specific step this week? Close briefly.
 
 ---
 
 ## Last Sunday — scripture heroes
 
-The final Sunday of the month looks at people in the scriptures who lived this principle.
-Young women study women in the scriptures; young men study men. The point is the question
-Elder Homer framed: *Who am I? Who am I becoming?*
+People in the scriptures who lived this principle. Young women study women; young men study men.
+The question underneath it, as Elder Homer framed it: *Who am I? Who am I becoming?*
 
-### Young Women — Deborah
+| Time | Segment |
+|------|---------|
+| 0–3 min | Read the passage |
+| 3–13 min | Discuss the hero |
+| 13–19 min | Close the loop on the month |
+| 19–22 min | Who am I becoming? |
 
-**Read:** Judges 4:4-9
+### 0–3 min · Read the passage
 
-She judged Israel and told Barak the truth to his face, including the part he did not want to hear.
+**Young Women — Deborah:** Judges 4:4-9
+**Young Men — Abinadi:** Mosiah 13:1-9
 
-- What did she actually risk?
-- Which of this month's invitations was she living?
+### 3–13 min · Discuss the hero
+
+*Deborah:* She judged Israel and told Barak the truth to his face, including the part he did not want to hear.
+
+*Abinadi:* One convert, and he never saw him. He delivered the message anyway.
+
+- What did they actually risk?
+- Which of this month's invitations were they living?
 - Where in your life is that same choice sitting in front of you?
 
-### Young Men — Abinadi
+### 13–19 min · Close the loop
 
-**Read:** Mosiah 13:1-9
+Bring back the invitations chosen on fast Sunday. Ask what happened — honestly, including where
+it didn't. This is the payoff for the whole month; protect these six minutes.
 
-One convert, and he never saw him. He delivered the message anyway.
+### 19–22 min · Who am I becoming?
 
-- What did he actually risk?
-- Which of this month's invitations was he living?
-- Where in your life is that same choice sitting in front of you?
-
-**Close the loop.** Bring back the invitations they chose on fast Sunday. Ask what happened.
-Then ask what they want to carry into next month.
+Ask the question directly, let it sit, and close.
 
 > These two figures are **suggestions from this guide, not an official assignment.** Swap in
 > anyone who fits your class better, and follow the material the Church publishes for that month.
+
+---
+
+## When you run short
+
+You will. Some Sundays quorum business eats ten minutes.
+
+**Never cut:** the scripture, the invitation, and your testimony. Those three fit in six minutes
+and are the lesson if everything else goes.
+
+**Cut first:** the second eternal truth, then the extra discussion questions, then the
+follow-up activity. Better to teach half a chapter well than to sprint through all of it.
+
+**Do not** solve a time problem by talking faster or by skipping the moment where they choose an
+invitation — that choice is the point of the lesson.
 
 ---
 
@@ -133,7 +193,8 @@ Then ask what they want to carry into next month.
 - [ ] Read chapter 11 of the guide all the way through, including the "What about ...?" answers
 - [ ] Read John 8:32 in context
 - [ ] Check the July 2027 *For the Strength of Youth* magazine for this month's supplemental material
-- [ ] Decide which one or two eternal truths matter most for *your* class this month
+- [ ] **Choose the one or two eternal truths you will actually teach** — before Sunday
+- [ ] Decide now what you will drop if you lose five minutes
 - [ ] Counsel with the quorum or class presidency — they lead, you support
 - [ ] Prepare one question you genuinely do not know the answer to
 - [ ] Know who in the room is having a hard month
