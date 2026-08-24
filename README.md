@@ -43,15 +43,77 @@ yarn build
 | `src/typeform/formConfig.js` | Form definition: screens, fields, choices, theme |
 | `src/typeform/TypeformLanding.js` | Flow, validation, keyboard handling, rendering |
 | `src/typeform/TypeformLanding.css` | Theme and layout |
-| `src/App.js` | Mounts the landing page and receives the submission |
+| `src/App.js` | Mounts the landing page and hands submissions to the sender |
+| `src/leads/submitLead.js` | Delivery to the Sheet: retries, offline queue |
+| `apps-script/Code.gs` | The Google Apps Script Web App that writes the rows |
 | `src/TodoApp.js` | The original todo-list exercise, kept for reference |
 
-## Submitting responses
+## Sending leads to a Google Sheet
 
-There is no backend wired up. `src/App.js` passes an `onSubmit` handler to
-`TypeformLanding`, which receives the collected answers as
-`[{ id, question, type, value }]` and currently logs them. Point that handler at
-your form endpoint, CRM or email tool to capture leads.
+Submissions are appended as rows to a Google Sheet through a Google Apps Script
+Web App. There is no server to run and nothing to pay for.
+
+**1. Create the sheet.** A new, empty Google Sheet is fine. The script creates a
+`Leads` tab and a header row on the first submission.
+
+**2. Add the script.** In that sheet: *Extensions > Apps Script*. Delete the
+placeholder `myFunction`, paste the contents of [`apps-script/Code.gs`](apps-script/Code.gs),
+and save.
+
+**3. Deploy it.** *Deploy > New deployment > Web app*, then set:
+
+| Setting | Value |
+|---|---|
+| Execute as | Me |
+| Who has access | Anyone |
+
+Authorize when Google prompts you (it warns because the script is unverified and
+yours — that is expected). Copy the Web app URL; it ends in `/exec`.
+
+**4. Point the app at it.**
+
+```bash
+cp .env.example .env.local
+# paste your /exec URL into REACT_APP_LEADS_ENDPOINT
+yarn start        # restart — CRA only reads env vars at startup
+```
+
+**5. Check it.** Fill the form out once. A row should appear on the `Leads` tab
+with a timestamp, a submission ID, and one column per question.
+
+### Gotchas worth knowing
+
+- **Editing the script does nothing until you redeploy.** *Deploy > Manage
+  deployments*, edit the active one, and publish a new version. This is the
+  single most common reason a working endpoint "stops" working.
+- **"Who has access: Anyone" means exactly that.** The URL accepts anonymous
+  POSTs, which is what lets the form submit without a login — but anyone who has
+  the URL can append rows. Keep it in `.env.local` (git-ignored) rather than
+  committing it. Note that any URL shipped in a frontend build is readable in
+  the browser's network tab, so treat this endpoint as public and the sheet as
+  append-only plumbing, not as a secret.
+- **Opening the `/exec` URL in a browser** returns `{"ok":true,...}`. That is a
+  quick way to confirm the deployment is live.
+
+### How delivery is handled
+
+`src/leads/submitLead.js` owns this, and is built so a lead is not lost to a bad
+network:
+
+1. The submission is written to `localStorage` **before** the request goes out,
+   so closing the tab mid-request doesn't drop it.
+2. Delivery is attempted up to three times with backoff.
+3. On success the queued copy is removed; on failure it stays queued and is
+   retried on the visitor's next page load (`flushPendingLeads` in `src/App.js`).
+4. Every submission carries a `submissionId`, and the Apps Script skips an ID it
+   has already written — so a retry after an unacknowledged delivery cannot
+   create a duplicate row.
+
+The visitor always reaches the thank-you screen, whether or not delivery
+succeeded. Failures are reported in the browser console rather than to them.
+
+If the endpoint is not configured, submissions are logged to the console with a
+warning and nothing is sent.
 
 ## Notes on the toolchain
 

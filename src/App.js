@@ -1,14 +1,14 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import TypeformLanding from './typeform/TypeformLanding';
+import { flushPendingLeads, submitLead } from './leads/submitLead';
 
 function App() {
-  // No backend is wired up yet — collected answers are logged so the flow can be
-  // verified end to end. Swap this for a POST to your form endpoint / CRM.
-  const handleSubmit = (responses) => {
-    console.log('Lead Magnet CTA Survey Form submission', responses);
-  };
+  // Retry anything a previous visit could not deliver.
+  useEffect(() => {
+    flushPendingLeads();
+  }, []);
 
-  return <TypeformLanding onSubmit={handleSubmit} />;
+  return <TypeformLanding onSubmit={submitLead} />;
 }
 
 export default App;
